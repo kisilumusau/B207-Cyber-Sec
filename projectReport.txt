@@ -1,6 +1,6 @@
 Project: SecureVault (B207 Assessment)
 
-GITHUB LINK : 
+GITHUB LINK : https://github.com/kisilumusau/B207-Cyber-Sec
 
 Overview:
 - SecureVault is a small desktop application to store and manage encrypted secrets (passwords, keys, notes) locally.
