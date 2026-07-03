@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+
+<h2>Password Vault</h2>
+
+<a href="/add">Add</a> |
+<a href="/logout">Logout</a>
+
+<hr>
+
+{% if creds %}
+
+    {% for c in creds %}
+        <div>
+            <p><b>Website:</b> {{ c.website }}</p>
+            <p><b>Username:</b> {{ c.username }}</p>
+            <p><b>Password:</b> {{ c.password }}</p>
+            <hr>
+        </div>
+    {% endfor %}
+
+{% else %}
+    <p>No saved passwords yet.</p>
+{% endif %}
+
+</body>
+</html>
